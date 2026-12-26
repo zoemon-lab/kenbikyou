@@ -1,0 +1,27 @@
+{
+  "name": "ケンビキョウ｜けんび鏡と観察記録",
+  "short_name": "ケンビキョウ",
+  "description": "「けんび鏡体験」では、プレパラートを動かすと像が逆向きに動く、倍率を上げると見える範囲がせまく暗くなる、ピント・しぼりの効果を画面で確かめられます（タマネギの表皮・ほおの内側・ゾウリムシ・ミドリムシ）。「計算」は接眼×対物の倍率、視野の直径",
+  "id": "/kenbikyou/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4d7c0f",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
